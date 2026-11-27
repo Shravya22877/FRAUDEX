@@ -66,13 +66,12 @@ app.add_middleware(
 
     CORSMiddleware,
 
-allow_origins=[
+    allow_origins=[
     "http://localhost:5173",
     "http://127.0.0.1:5173",
     "https://frontend-three-bay-20.vercel.app",
+    "chrome-extension://bbonphaakgonpbcpckhgommbfdlimdfp",
 ],
-
-    allow_origin_regex=r"chrome-extension://[a-p]{32}",
 
     allow_credentials=False,
 
