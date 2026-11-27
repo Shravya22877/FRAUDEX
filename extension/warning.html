@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>FRAUDEX - Security Warning</title>
+  <link rel="stylesheet" href="warning.css">
+  <script src="warning.js" defer></script>
+</head>
+<body>
+  <main class="warning-container">
+    <div class="brand">
+      <span class="brand-icon">F</span>
+      <span>FRAUDEX</span>
+    </div>
+
+    <section class="warning-card">
+      <div class="warning-icon" aria-hidden="true">!</div>
+
+      <p class="eyebrow">BROWSER PROTECTION</p>
+      <h1>Potentially Dangerous Website</h1>
+
+      <p class="description">
+        FRAUDEX detected suspicious indicators in the link you tried to open.
+        Review the details before continuing.
+      </p>
+
+      <div class="details">
+        <h2>Why was this flagged?</h2>
+        <p id="warning-summary">Checking details...</p>
+
+        <h2>Recommended action</h2>
+        <p id="recommended-action">Please wait...</p>
+      </div>
+
+      <div class="destination">
+        <span>DESTINATION URL</span>
+        <p id="destination-url">Loading URL...</p>
+      </div>
+
+      <div class="actions">
+        <button id="return-button" class="return-button">
+          Return to Safety
+        </button>
+
+        <button id="proceed-button" class="proceed-button">
+          Proceed Anyway
+        </button>
+      </div>
+
+      <p class="disclaimer">
+        No security tool can guarantee that a website is safe.
+        Continue only if you understand the risk.
+      </p>
+    </section>
+
+    <footer>
+      FRAUDEX · AI-powered phishing and fraud detection
+    </footer>
+  </main>
+</body>
+</html>
